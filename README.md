@@ -1,6 +1,6 @@
 # EX.No: 03 DEVELOP A DJANGO-BASED CRUD APPLICATION
 ## Date: 08/12/2026
-## REG NO: 26016351
+## REG NO: 26015785
 ## AIM
 
 To develop a Django-based web application that performs CRUD (Create, Read, Update, and Delete) operations on student records.
