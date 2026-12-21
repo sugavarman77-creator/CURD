@@ -717,9 +717,9 @@ footer {
 
 
 ## OUTPUT
-![alt text](<screenshots/Screenshot 2026-12-08 152422.png>)
-![alt text](<screenshots/Screenshot 2026-12-08 152444.png>)
-![alt text](<screenshots/Screenshot 2026-12-08 152503.png>)
+![alt text](<https://raw.githubusercontent.com/hemprakash-learner/CRUD/main/screenshots/Screenshot%202026-12-08%20152422.png>)
+![alt text](<https://raw.githubusercontent.com/hemprakash-learner/CRUD/main/screenshots/Screenshot%202026-12-08%20152444.png>)
+![alt text](<https://raw.githubusercontent.com/hemprakash-learner/CRUD/main/screenshots/Screenshot%202026-12-08%20152503.png>)
 
 ## RESULT
 
